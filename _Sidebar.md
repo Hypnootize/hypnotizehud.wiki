@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oG7xN4t.png)
+![](https://i.imgur.com/Nq0ArKR.png)
 
 ## ⚙️ SETUP
 * [INSTALLATION](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Installation)
