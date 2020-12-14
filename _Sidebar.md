@@ -1,3 +1,5 @@
+![](https://i.imgur.com/oG7xN4t.png)
+
 ## ⚙️ SETUP
 * [INSTALLATION](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Installation)
 * [RESOLUTION FIXES](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Resolution-Fixes)
