@@ -1,9 +1,23 @@
 ## ⚙️ SETUP
 * [INSTALLATION](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Installation)
 * [RESOLUTION FIXES](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Resolution-Fixes)
+* [TROUBLESHOOT]()
 
 ## 🔧 CUSTOMIZATION
+* [CROSSHAIRS]()
+* [COLORS]()
+* [FONTS]()
+* [SCOREBOARD]()
+* [TEAM STATUS]()
+* [STREAMER HUD]()
+* [MENU BACKGROUND]()
+* [HEALTH BOX STYLE]()
 
 ## 🔗 LINKS
+* [DOWNLOAD](https://github.com/Hypnootize/Hypnotize-Hud/archive/master.zip)
+* [SCREENSHOTS](https://imgur.com/a/4sgZ1)
+* [HUDS.TF](https://huds.tf/site/s-Hypnotize-Hud)
 
 ## ❤️ CREDITS
+* [CREDITS]()
+* [SPECIAL THANKS]()
