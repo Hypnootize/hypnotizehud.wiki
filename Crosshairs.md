@@ -25,4 +25,6 @@ The crosshair color can be changed from `Hypnotize Hud\customizations\colors.res
 # ANIMATING THE CROSSHAIR
 The HUD crosshair can be animated to make it flash everytime an enemy was hit, to do so navigate to `Hypnotize Hud\customizations\crosshairs_animations.txt` and from this file simply remove the double slash `//` from both `Animate 	"CustomCrosshair"...` lines in order to activate them.
 
+![](https://i.imgur.com/AFQN0yb.png)
+
 The flash color is set to be red by default but it can be changed from `Hypnotize Hud\customizations\colors.res` once again, by editing the `"Crosshair Pulse"` color code.
