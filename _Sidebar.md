@@ -6,7 +6,7 @@
 * [TROUBLESHOOT]()
 
 ## 🔧 CUSTOMIZATION
-* [CROSSHAIRS]()
+* [CROSSHAIRS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Crosshairs)
 * [COLORS]()
 * [FONTS]()
 * [SCOREBOARD]()
