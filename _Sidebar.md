@@ -9,6 +9,7 @@
 * [CROSSHAIRS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Crosshairs)
 * [COLORS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
+* [DAMAGE NUMBERS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Damage-Numbers)
 * [SCOREBOARD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Scoreboard)
 * [TEAM STATUS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Team-Status)
 * [STREAMER HUD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Streamer-HUD)
