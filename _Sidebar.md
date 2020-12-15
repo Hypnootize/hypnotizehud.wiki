@@ -21,5 +21,4 @@
 * [HUDS.TF](https://huds.tf/site/s-Hypnotize-Hud)
 
 ## ❤️ CREDITS
-* [CREDITS]()
-* [SPECIAL THANKS]()
+* [CREDITS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Credits)
