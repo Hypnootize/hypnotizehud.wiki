@@ -11,7 +11,7 @@
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
 * [SCOREBOARD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Scoreboard)
 * [TEAM STATUS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Team-Status)
-* [STREAMER HUD]()
+* [STREAMER HUD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Streamer-HUD)
 * [MENU BACKGROUND]()
 * [HEALTH BOX STYLE]()
 
