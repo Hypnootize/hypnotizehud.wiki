@@ -7,7 +7,7 @@
 
 ## 🔧 CUSTOMIZATION
 * [CROSSHAIRS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Crosshairs)
-* [COLORS]()
+* [COLORS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
 * [SCOREBOARD]()
 * [TEAM STATUS]()
