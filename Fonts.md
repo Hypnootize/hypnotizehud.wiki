@@ -10,6 +10,8 @@ In order to change the font navigate to `Hypnotize Hud\customizations\alternativ
 
 * Choose a font from the screenshot above 
 * Remove the double slash `//` from the line representing the choosen font
+
+![](https://i.imgur.com/Ket1ebi.png)
 * **IMPORTANT**, Make sure to add the double slash `//` to any other line previously in use
 
 _QUICK EXAMPLE_
