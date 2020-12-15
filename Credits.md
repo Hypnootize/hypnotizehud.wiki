@@ -1,5 +1,6 @@
 # CREDITS
 
+* HUD Base: m0re hud
 * Inspiration: Colly, Pigby, Jarateking, Omnibombulator, extracrispy, Whisker, Wiethoofd
 * Crosshairs: Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n
 * Streamer Mode: Whisker, Omnibombulator
@@ -7,5 +8,5 @@
 
 # SPECIAL THANKS
 
-* HUD Help & Feedback: bLa, Zetos, Jarateking, Wiethoofd, Whisker, my Italian buddies and the whole [HUDS.TF Discord](http://discord.huds.tf)
+* HUD Help & Feedback: bLa, Zetos, Jarateking, Whisker, Wiethoofd, my Italian buddies and the whole [HUDS.TF Discord](http://discord.huds.tf)
 * References & Guides: Omnibombulator, Doodle, Jarateking, Wiet, Rays
