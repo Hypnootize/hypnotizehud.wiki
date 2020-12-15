@@ -1,4 +1,4 @@
-# Scoreboard
+# SCOREBOARDS
 
 HypnotizeHUD features two types of scoreboard: `Full Stats` and `Short Stats`
 
