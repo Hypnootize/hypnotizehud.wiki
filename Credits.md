@@ -1,4 +1,4 @@
-#CREDITS
+# CREDITS
 
 * Inspiration: Colly, Pigby, Jarateking, Omnibombulator, extracrispy, Whisker, Wiethoofd
 * Crosshairs: Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n
