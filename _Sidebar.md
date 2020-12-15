@@ -10,7 +10,7 @@
 * [COLORS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
 * [SCOREBOARD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Scoreboard)
-* [TEAM STATUS]()
+* [TEAM STATUS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Team-Status)
 * [STREAMER HUD]()
 * [MENU BACKGROUND]()
 * [HEALTH BOX STYLE]()
