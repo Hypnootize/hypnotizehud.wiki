@@ -1,11 +1,11 @@
 ![](https://i.imgur.com/Nq0ArKR.png)
 
-## ⚙️ SETUP
+## ⚙️ [SETUP](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Setup)
 * [INSTALLATION](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Installation)
 * [RESOLUTION FIXES](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Resolution-Fixes)
 * [TROUBLESHOOT](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Troubleshoot)
 
-## 🔧 CUSTOMIZATION
+## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Customization)
 * [CROSSHAIRS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Crosshairs)
 * [COLORS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
