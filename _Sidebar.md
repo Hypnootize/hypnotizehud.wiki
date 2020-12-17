@@ -16,7 +16,7 @@
 * [MENU BACKGROUND](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Menu-Background)
 * [HEALTH BOX STYLE](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Health-Box)
 
-## 🔗 LINKS
+## 🔗 [LINKS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Links)
 * [DOWNLOAD](https://github.com/Hypnootize/Hypnotize-Hud/archive/master.zip)
 * [SCREENSHOTS](https://imgur.com/a/4sgZ1)
 * [HUDS.TF](https://huds.tf/site/s-Hypnotize-Hud)
