@@ -18,3 +18,6 @@ for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_bl
 
 ## STATIC DAMAGE NUMBERS COLOR
 The color of the static damage numbers _(damage numbers above the health)_ can be changed from `Hypnotize Hud\customizations\colors.res` and edit the color of `"Last Damage Done"`
+
+## HEALING NUMBERS
+The number color for positive damage (for example when you hit an arrow as medic) can be changed from `Hypnotize Hud\customizations\colors.res` under `"Heal Numbers"`
