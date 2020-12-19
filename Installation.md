@@ -27,6 +27,9 @@ If the hud is installed correclty your custom folder should look something like 
 
 **About linux users: dependig on the distro in use you might need to change the folder name to only feature lowercase letters `hypnotize hud` in order to make the HUD lauch properly!**
 
+## SUGGESTIONS
+I suggest using `"tf_hud_target_id_disable_floating_health" "1"` since the floating version is not as consistent and is known to bug every now and then!
+
 ## FIXING THE HUD FOR DIFFERENT RESOLUTIONS
 If your game is running on any aspect ration different than 16:9 checkout the process on how to apply the needed fixes to run the HUD on your specific ratio [HERE](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Resolution-Fixes)
 
