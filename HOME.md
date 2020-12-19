@@ -1,3 +1,5 @@
+![](https://i.imgur.com/oG7xN4t.png)
+
 # WELCOME TO THE HYPNOTIZE HUD WIKI!
 Use the side bar to navigate the wiki pages and find useful informations and instructions about HypnotizeHUD!
 
