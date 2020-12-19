@@ -10,7 +10,7 @@ HypnotizeHUD menus do not support all aspect ratios by default therefore its nee
 
 **NOTE: ONLY ONE FOLDER SHOULD STAY WITHOUT UNDERSCORE.**
 
-For example if I want to activate the 4:3 fix I will remove the underscore from the `4x3_` folder in order to achieve `4x3` and then I will add the underscore to the `16x9` folder > `16x9_`. In the end it should look something like this:
+**EXAMPLE:** if I want to activate the 4:3 fix I will remove the underscore from the `4x3_` folder in order to achieve `4x3` and then I will add the underscore to the `16x9` folder > `16x9_`. In the end it should look something like this:
 
 ![](https://i.imgur.com/lmB1m3O.png)
 
