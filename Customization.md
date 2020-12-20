@@ -1,6 +1,7 @@
 # CUSTOMIZATION
 
 * [CROSSHAIRS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Crosshairs)
+* [HITMARKERS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Hitmarkers)
 * [COLORS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Colors)
 * [FONTS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Fonts)
 * [CHAT](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Chat)
