@@ -25,8 +25,6 @@ If the hud is installed correclty your custom folder should look something like 
 
 ![](https://i.imgur.com/T9THN8C.png)
 
-**About linux users: dependig on the distro in use you might need to change the folder name to only feature lowercase letters `hypnotize hud` in order to make the HUD lauch properly!**
-
 ## SUGGESTIONS
 I suggest using `"tf_hud_target_id_disable_floating_health" "1"` since the floating version is not as consistent and is known to bug every now and then!
 
