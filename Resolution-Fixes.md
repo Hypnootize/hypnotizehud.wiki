@@ -1,6 +1,6 @@
 ## INTRODUCTION
 
-HypnotizeHUD menus do not support all aspect ratios by default therefore its need to apply the correct resolution fixes once the HUD is installed.
+HypnotizeHUD menus do not support all aspect ratios by default therefore its needed to apply the correct resolution fixes once the HUD is installed.
 
 ## PROCESS
 
