@@ -4,7 +4,7 @@ In order to make any custom background work with HypnotizeHUD you will need to r
 
 * Navigate to `Hypnotize Hud/Resource/UI/MainMenuOverride.res`
 * Inside `MainMenuOverride.res` CTRL+F for `"BackgroundCustom"`
-* Change the `"visible"` from `"1"` to `"0"`
+* Change the `"wide"` from `"f0"` to `"0"`
 
 _you most likely won't notice any difference with or without this element, the only reason it is there is to get rid of the console and server browser dimmer_
 
