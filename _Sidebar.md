@@ -17,6 +17,7 @@
 * [STREAMER HUD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Streamer-HUD)
 * [MENU BACKGROUND](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Menu-Background)
 * [HEALTH BOX STYLE](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Health-Box)
+* [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/hypnotize-hud/wiki/Transparent-Viewmodels)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Links)
 * [DOWNLOAD](https://github.com/Hypnootize/Hypnotize-Hud/archive/master.zip)
