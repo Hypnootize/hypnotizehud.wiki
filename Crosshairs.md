@@ -2,7 +2,7 @@
 ![](https://i.imgur.com/BTgCswQ.png)
 
 ## ENABLING THE CROSSHAIR
-* Navigate to `Hypnotize Hud\customizations\crosshair.res`
+* Navigate to `Hypnotize Hud\customizations\crosshairs and hitmarker.res`
 * Edit the `"visible"` to `"1"` in order to activate the crosshair
 
 ## CHANGING CROSSHAIR TYPE
@@ -23,7 +23,7 @@ Edit both `"xpos"` and `"ypos"` values to perfectly center the crosshair. By def
 The crosshair color can be changed from `Hypnotize Hud\customizations\colors.res` by editing the **R**(red) **G**(green) **B**(blue) **A**(alpha) code of `"crosshair"`
 
 # ANIMATING THE CROSSHAIR
-The HUD crosshair can be animated to make it flash everytime an enemy was hit, to do so navigate to `Hypnotize Hud\customizations\crosshairs_animations.txt` and from this file simply remove the double slash `//` from both `Animate 	"CustomCrosshair"...` lines in order to activate them.
+The HUD crosshair can be animated to make it flash everytime an enemy was hit, to do so navigate to `Hypnotize Hud\customizations\crosshairs and hitmarker animation.txt` and from this file simply remove the double slash `//` from both `Animate "CustomCrosshair"...` lines in order to activate them.
 
 ![](https://i.imgur.com/AFQN0yb.png)
 
