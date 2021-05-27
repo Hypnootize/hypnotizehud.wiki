@@ -1,5 +1,5 @@
 # HUD CROSSHAIRS
-![](https://i.imgur.com/BTgCswQ.png)
+![](https://i.imgur.com/qa3DwjQ.png)
 
 ## ENABLING THE CROSSHAIR
 * Navigate to `Hypnotize Hud\customizations\crosshairs and hitmarker.res`
