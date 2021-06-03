@@ -15,7 +15,7 @@ To:
 #base "../scripts/transparent_viewmodels.res"
 ```
 
-Comment the line again to disable the transparent viewmodels. It's possible to enable and disable transparent viewmodels even while in gameby commenting or uncommenting the line and then using `hud_reloadscheme`
+Comment the line again to disable the transparent viewmodels. It's possible to enable and disable transparent viewmodels even while in game by commenting or uncommenting the line and then using `hud_reloadscheme`
 
 ## EXTRA COMMANDS
 
