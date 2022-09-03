@@ -1,7 +1,7 @@
 # TEAM STATUS
 HypnotizeHUD features two types of match status: `Big Health Bar` and `Small Health Bar`
 
-![](https://i.imgur.com/NuA8Bee.png)
+![](https://i.imgur.com/xoQ3ap3.png)
 
 To switch between the two navigate to `Hypnotize Hud\customizations\team status.res`, inside this file you can find two lines starting with `#base...` where each line represents a different team status.
 
