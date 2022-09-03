@@ -1,7 +1,7 @@
 # HEALTH STYLES
 HypnotizeHUD features two types of health animations: `Normal` and `Box`
 
-![](https://i.imgur.com/yJWQy6N.png)
+![](https://i.imgur.com/ZBo6ENf.png)
 
 To switch between the two navigate to `Hypnotize Hud\customizations\Health.res`, inside this file you can find two lines starting with `#base...` where each line represents a different health style.
 
