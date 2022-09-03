@@ -12,4 +12,5 @@
 * [STREAMER HUD](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Streamer-HUD)
 * [MENU BACKGROUND](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Menu-Background)
 * [FAVORITE SERVER](https://github.com/Hypnootize/hypnotize-hud/wiki/Favorite-Server)
+* [SPEEDOMETER](https://github.com/Hypnootize/hypnotize-hud/wiki/Speedometer)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/hypnotize-hud/wiki/Transparent-Viewmodels)
