@@ -2,7 +2,7 @@
 
 HypnotizeHUD features two types of scoreboard: `Full Stats` and `Short Stats`
 
-![](https://i.imgur.com/CxAwbr6.png)
+![](https://i.imgur.com/iaDweET.png)
 
 To switch between the two navigate to `Hypnotize Hud\customizations\Scoreboards.res`, inside this file you can find two lines starting with `#base...` where each line represents a different scoreboard.
 
