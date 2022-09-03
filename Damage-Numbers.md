@@ -18,7 +18,7 @@ for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_bl
 
 ## DAMAGE SIZE AND STYLE CUSTOMIZATION
 
-![](https://i.imgur.com/PWtx1tH.png)
+![](https://i.imgur.com/1pAjIe6.png)
 
 In order to customize the damage numbers size or style navigate to Hypnotize Hud\customizations\Damage.res, inside this file you can find six lines starting with #base... where each line represents a different type of damage style.
 
