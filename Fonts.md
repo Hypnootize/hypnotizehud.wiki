@@ -1,5 +1,5 @@
 # EXTRA HUD FONTS
-![](https://i.imgur.com/c9dEifT.png)
+![](https://i.imgur.com/jnDBai0.png)
 
 With HypnotizeHUD is possible to easily change the font to a selected ammount of pre-installed fonts.
 
