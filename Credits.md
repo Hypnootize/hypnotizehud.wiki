@@ -10,5 +10,5 @@
 
 # SPECIAL THANKS
 
-* **HUD Help & Feedback:** bLa, Zetos, qkeitoe, Jarateking, Whisker, Wiethoofd, my Italian buddies and the whole [HUDS.TF Discord](http://discord.huds.tf)
+* **HUD Help & Feedback:** bLa, Zetos, qkeitoe, AlwaySleepy, Jarateking, Whisker, Wiethoofd, my Italian buddies and the whole [HUDS.TF Discord](http://discord.huds.tf)
 * **References & Guides:** Omnibombulator, Doodle, Jarateking, Wiet, Rays
